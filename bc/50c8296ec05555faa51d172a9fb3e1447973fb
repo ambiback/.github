@@ -1,0 +1,30 @@
+profile/images/banner.svg
+  s_86180ea7c57f59::t_1a60e26c4aa8a4 1-88
+  s_77e3f59e543ceb::t_6227130d72076f 89-90
+profile/README.md
+  s_86180ea7c57f59::t_b2b91863679c65 1-46,48,50,52,54-57,59,61,63,65,67-70,72,74,76-91,93,95-108,120,126,128-129,131,133-135,137,139,141,143-149,154,166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bc50c8296ec05555faa51d172a9fb3e1447973fb",
+  "prompts": {},
+  "sessions": {
+    "s_77e3f59e543ceb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27642-ff41-7301-86b0-142fa3cdc474",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Andre Lorbach <alorbach@adiscon.com>"
+    },
+    "s_86180ea7c57f59": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b61afb52-cc3d-4e03-abfc-e1226804513a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Andre Lorbach <alorbach@adiscon.com>"
+    }
+  }
+}
