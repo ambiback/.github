@@ -98,10 +98,10 @@ The v0r1 LED controller PCB for the M5Stack Atom Lite was designed by [Andreas "
 
 | Repository | What it is | State |
 | --- | --- | --- |
-| [ambiback-firmware](https://github.com/ambiback/ambiback-firmware) | ESP32 firmware | All 14 device types compile with Arduino ESP32 core 3.3.7, not tested on hardware since the migration |
-| [ambiback-ui](https://github.com/ambiback/ambiback-ui) | React web interface | [Live on GitHub Pages](https://ambiback.github.io/ambiback-ui/), tested against simulated devices |
+| [ambiback-firmware](https://github.com/ambiback/ambiback-firmware) | ESP32 firmware | All 14 device types compile with Arduino ESP32 core 3.3.7. Tested on real hardware: operating modes and colour test (0.5.238), Philips Hue and online update; on an M5Stack Timer Camera X the firmware list (0.5.239), automatic corner detection in a dark room (0.5.240) and relaying to a Bridge (0.5.243). Unit CamS3 not confirmed yet |
+| [ambiback-ui](https://github.com/ambiback/ambiback-ui) | React web interface | [Live on GitHub Pages](https://ambiback.github.io/ambiback-ui/), tested on real hardware |
 | [ambiback-web-flasher](https://github.com/ambiback/ambiback-web-flasher) | USB flasher in the browser | [Live](https://ambiback.github.io/ambiback-web-flasher/), flashing tested on real boards |
-| [ambiback-flasher](https://github.com/ambiback/ambiback-flasher) | Windows tool to build and flash | [Release](https://github.com/ambiback/ambiback-flasher/releases/latest) with installer, not tested with hardware |
+| [ambiback-flasher](https://github.com/ambiback/ambiback-flasher) | Windows tool to build and flash | [Release](https://github.com/ambiback/ambiback-flasher/releases/latest) with installer, version 1.1.2 tested with real hardware |
 | [ambiback-manager](https://github.com/ambiback/ambiback-manager) | Android app | [Release](https://github.com/ambiback/ambiback-manager/releases/latest), tested on a phone with real AmbiBack hardware |
 | [ambiback-pc](https://github.com/ambiback/ambiback-pc) | Windows client | [Release](https://github.com/ambiback/ambiback-pc/releases/latest), Hue and WLED tested with real devices, testers wanted for the other lights |
 | [ambiback-hardware](https://github.com/ambiback/ambiback-hardware) | LED controller PCB | Prototype, not tested with the current firmware |
@@ -140,10 +140,10 @@ Die Firmware baut für 14 ESP32-Boards. Bilder der Boards und Programme stehen o
 
 | Repository | Was es ist | Stand |
 | --- | --- | --- |
-| [ambiback-firmware](https://github.com/ambiback/ambiback-firmware) | ESP32-Firmware für LEDs, Kamera, DreamScreen, Hue und Netzwerk-Clients | Alle 14 Gerätetypen bauen mit dem Arduino-ESP32-Core 3.3.7, seit dem Umzug nicht auf Hardware getestet |
-| [ambiback-ui](https://github.com/ambiback/ambiback-ui) | Weboberfläche für Handy und Desktop | [Auf GitHub Pages](https://ambiback.github.io/ambiback-ui/), gegen simulierte Geräte getestet |
+| [ambiback-firmware](https://github.com/ambiback/ambiback-firmware) | ESP32-Firmware für LEDs, Kamera, DreamScreen, Hue und Netzwerk-Clients | Alle 14 Gerätetypen bauen mit dem Arduino-ESP32-Core 3.3.7. Auf echter Hardware getestet: Betriebsarten und Farbtest (0.5.238), Philips Hue und Online-Update; auf einer M5Stack Timer Camera X die Firmware-Liste (0.5.239), die automatische Eckenerkennung im dunklen Raum (0.5.240) und die Weiterleitung an eine Bridge (0.5.243). Unit CamS3 noch nicht bestätigt |
+| [ambiback-ui](https://github.com/ambiback/ambiback-ui) | Weboberfläche für Handy und Desktop | [Auf GitHub Pages](https://ambiback.github.io/ambiback-ui/), auf echter Hardware getestet |
 | [ambiback-web-flasher](https://github.com/ambiback/ambiback-web-flasher) | USB-Flasher im Browser mit seriellem Monitor und Absturz-Decoder | [Online](https://ambiback.github.io/ambiback-web-flasher/), Flashen auf echten Boards getestet |
-| [ambiback-flasher](https://github.com/ambiback/ambiback-flasher) | Windows-Tool zum Bauen und Flashen der Firmware | [Release](https://github.com/ambiback/ambiback-flasher/releases/latest) mit Installer, nicht mit Hardware getestet |
+| [ambiback-flasher](https://github.com/ambiback/ambiback-flasher) | Windows-Tool zum Bauen und Flashen der Firmware | [Release](https://github.com/ambiback/ambiback-flasher/releases/latest) mit Installer, Version 1.1.2 mit echter Hardware getestet |
 | [ambiback-manager](https://github.com/ambiback/ambiback-manager) | Android-App zum Finden, Einrichten und Steuern | [Release](https://github.com/ambiback/ambiback-manager/releases/latest), auf einem Handy mit echter AmbiBack-Hardware getestet |
 | [ambiback-pc](https://github.com/ambiback/ambiback-pc) | Windows-Client für AmbiBack, Hue, WLED, Govee, OpenRGB, Nanoleaf und LIFX | [Release](https://github.com/ambiback/ambiback-pc/releases/latest), Hue und WLED mit echten Geräten getestet, Tester für die übrigen Lampen gesucht |
 | [ambiback-hardware](https://github.com/ambiback/ambiback-hardware) | Platine für den LED-Controller | Prototyp, nicht mit der aktuellen Firmware getestet |
