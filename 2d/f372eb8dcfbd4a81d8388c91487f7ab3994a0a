@@ -1,0 +1,43 @@
+CODE_OF_CONDUCT.md
+  s_1631321473fcc1::t_cf17ba9575c957 1-23
+CONTRIBUTING.md
+  s_1631321473fcc1::t_5760a2534d3c75 1-37
+ISSUE_TEMPLATE/bug_report.yml
+  s_1631321473fcc1::t_047df97d3c03aa 1-41
+ISSUE_TEMPLATE/config.yml
+  s_1631321473fcc1::t_f93213e77d820f 1-14
+ISSUE_TEMPLATE/feature_request.yml
+  s_1631321473fcc1::t_db705d4f261b9b 1-23
+SECURITY.md
+  s_1631321473fcc1::t_41a785c495cd3e 1-21
+SUPPORT.md
+  s_f035e1deb5e315::t_ebbf505e5f62e7 1-15
+profile/README.md
+  s_1631321473fcc1::t_2ae5058d22eef2 17
+pull_request_template.md
+  s_1631321473fcc1::t_6f33619a972a05 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2df372eb8dcfbd4a81d8388c91487f7ab3994a0a",
+  "prompts": {},
+  "sessions": {
+    "s_1631321473fcc1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "40aaee28-817d-46ed-b475-bf3d75f9a242",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Andre Lorbach <alorbach@adiscon.com>"
+    },
+    "s_f035e1deb5e315": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fcb5edfd-c63a-4265-80af-02bf35a40655",
+        "model": "unknown"
+      },
+      "human_author": "Andre Lorbach <alorbach@adiscon.com>"
+    }
+  }
+}
