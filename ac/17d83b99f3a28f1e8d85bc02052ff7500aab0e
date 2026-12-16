@@ -1,0 +1,43 @@
+social-preview/README.md
+  s_f035e1deb5e315::t_e985e2eb2446fe 1-16
+social-preview/ambiback-firmware.svg
+  s_1631321473fcc1::t_59c7ccd7a3550c 1-38
+social-preview/ambiback-flasher.svg
+  s_1631321473fcc1::t_0f6510fb7e345a 1-19
+social-preview/ambiback-hardware.svg
+  s_1631321473fcc1::t_d45147e4e86848 1-19
+social-preview/ambiback-manager.svg
+  s_1631321473fcc1::t_825eeddcc7c926 1-19
+social-preview/ambiback-pc.svg
+  s_1631321473fcc1::t_2bda5355122e37 1-19
+social-preview/ambiback-ui.svg
+  s_1631321473fcc1::t_25aa769dd65249 1-19
+social-preview/ambiback-web-flasher.svg
+  s_1631321473fcc1::t_199264afc192ae 1-19
+social-preview/make_previews.py
+  s_f035e1deb5e315::t_94e6e59c52faa5 1-122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ac17d83b99f3a28f1e8d85bc02052ff7500aab0e",
+  "prompts": {},
+  "sessions": {
+    "s_1631321473fcc1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "40aaee28-817d-46ed-b475-bf3d75f9a242",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Andre Lorbach <alorbach@adiscon.com>"
+    },
+    "s_f035e1deb5e315": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fcb5edfd-c63a-4265-80af-02bf35a40655",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Andre Lorbach <alorbach@adiscon.com>"
+    }
+  }
+}
