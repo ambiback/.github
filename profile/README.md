@@ -14,6 +14,7 @@
   <a href="https://www.ambiback.de/"><b>Website</b></a> ·
   <a href="https://ambiback.github.io/ambiback-web-flasher/"><b>Web Flasher</b></a> ·
   <a href="https://ambiback.github.io/ambiback-ui/"><b>Web UI</b></a> ·
+  <a href="https://github.com/ambiback/.github/discussions"><b>Discussions</b></a> ·
   <a href="#deutsch"><b>Deutsch</b></a>
 </p>
 

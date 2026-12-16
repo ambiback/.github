@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest a concrete improvement for this repository
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For open ideas that need discussion, please use [Discussions › Ideas](https://github.com/ambiback/.github/discussions/categories/ideas).
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+      description: Describe the problem or the use case.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Suggested solution
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you considered
