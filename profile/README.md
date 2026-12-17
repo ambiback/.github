@@ -46,6 +46,31 @@ The firmware builds for 14 ESP32 boards, among them:
   <img src="images/boards.png" alt="M5Stack Timer Camera X, M5Stack Unit CamS3 5MP, M5Stack Atom Lite, AmbiBack LED V1 and AmbiBack Bridge" width="100%">
 </p>
 
+## Build your own
+
+The basic build needs no PCB and no soldering. There are two common setups:
+
+| | PC build | Camera build |
+| --- | --- | --- |
+| Colors come from | [AmbiBack PC](https://github.com/ambiback/ambiback-pc) on Windows | A camera that films the TV, so it works with any source: consoles, TV apps, set-top boxes |
+| LED controller | M5Stack Atom Lite (`ESP32_M5ST_ATOMLITE`) | M5Stack Atom Lite (`ESP32_M5ST_ATOMLITE`) |
+| Camera | – | M5Stack Timer Camera X (`ESP32_M5ST_CAM_TIMER_X`). It sends the colors to the LED controller over Wi-Fi |
+| LEDs | WS2812B strip, 5 V | WS2812B strip, 5 V |
+| Power | 5 V supply sized for the strip | 5 V supply sized for the strip, plus USB power for the camera |
+
+1. **Wire it:** LED data (DIN) to the yellow wire of the Atom Lite's Grove port (GPIO 26). 5 V and GND from the power supply to the strip, and GND of the supply also to the Atom Lite.
+2. **Flash it:** install the firmware on each board with the [Web Flasher](https://ambiback.github.io/ambiback-web-flasher/) and set up Wi-Fi there.
+3. **Set it up:** in the [Web UI](https://ambiback.github.io/ambiback-ui/), set the LED count and where the strip starts. For the camera build, select the LED controller on the camera's page and press **Detect TV corners**.
+4. **Mount it:** the strip goes on the back of the TV, the camera in front of it facing the screen. Holders to print are on the [3D print page](https://www.ambiback.de/en/diy/3d-print/).
+
+Good to know:
+
+- The firmware drives WS2812B LEDs (GRB), up to 256 per output.
+- At full white a WS2812B LED draws up to about 60 mA, so a strip with 60 LEDs/m draws up to about 3.6 A per meter. Choose the supply for that, and feed power in at both ends of long strips.
+- The [M5Stack Unit CamS3-5MP](https://docs.m5stack.com/en/unit/Unit_CamS3-5MP) is camera and LED controller in one device. It has not been tested on hardware yet.
+- The [PCB](https://github.com/ambiback/ambiback-hardware) is optional and still a prototype.
+- The parts with links are in the [firmware README](https://github.com/ambiback/ambiback-firmware#parts) and on the [parts page](https://www.ambiback.de/en/diy/parts/). What has been tested is in the table under [All repositories](#all-repositories). Built one? Share it in [Discussions](https://github.com/ambiback/.github/discussions).
+
 ## Projects
 
 ### Web UI · [ambiback-ui](https://github.com/ambiback/ambiback-ui)
@@ -136,6 +161,31 @@ Philips Hue, DreamScreen, WLED, Govee, OpenRGB, Nanoleaf, LIFX and M5Stack are t
 3. **Leuchten:** Die Kamera filmt den Fernseher, oder [AmbiBack PC](https://github.com/ambiback/ambiback-pc) sendet die Bildschirmfarben. Philips-Hue-Lampen können mitleuchten.
 
 Die Firmware baut für 14 ESP32-Boards. Bilder der Boards und Programme stehen oben im englischen Teil.
+
+### Selbst bauen
+
+Der Grundaufbau braucht keine Platine und keinen Lötkolben. Es gibt zwei übliche Varianten:
+
+| | PC-Variante | Kamera-Variante |
+| --- | --- | --- |
+| Farben kommen von | [AmbiBack PC](https://github.com/ambiback/ambiback-pc) unter Windows | einer Kamera, die den Fernseher filmt, also von jeder Quelle: Konsole, TV-Apps, Receiver |
+| LED-Controller | M5Stack Atom Lite (`ESP32_M5ST_ATOMLITE`) | M5Stack Atom Lite (`ESP32_M5ST_ATOMLITE`) |
+| Kamera | – | M5Stack Timer Camera X (`ESP32_M5ST_CAM_TIMER_X`). Sie schickt die Farben per WLAN an den LED-Controller |
+| LEDs | WS2812B-Streifen, 5 V | WS2812B-Streifen, 5 V |
+| Strom | 5-V-Netzteil passend zum Streifen | 5-V-Netzteil passend zum Streifen, dazu USB-Strom für die Kamera |
+
+1. **Verkabeln:** LED-Daten (DIN) an die gelbe Ader des Grove-Anschlusses am Atom Lite (GPIO 26). 5 V und GND vom Netzteil an den Streifen, GND des Netzteils auch an den Atom Lite.
+2. **Flashen:** Die Firmware mit dem [Web Flasher](https://ambiback.github.io/ambiback-web-flasher/) auf jedes Board spielen und dort das WLAN einrichten.
+3. **Einrichten:** In der [Weboberfläche](https://ambiback.github.io/ambiback-ui/) LED-Anzahl und Anfang des Streifens einstellen. Bei der Kamera-Variante auf der Seite der Kamera den LED-Controller auswählen und **Detect TV corners** drücken.
+4. **Montieren:** Der Streifen kommt auf die Rückseite des Fernsehers, die Kamera davor mit Blick auf den Bildschirm. Halter zum Drucken gibt es auf der [Druckdaten-Seite](https://www.ambiback.de/selbstbau/druckdaten/).
+
+Gut zu wissen:
+
+- Die Firmware steuert WS2812B-LEDs (GRB), bis zu 256 pro Ausgang.
+- Bei vollem Weiß zieht eine WS2812B-LED bis zu etwa 60 mA, ein Streifen mit 60 LEDs/m also bis zu etwa 3,6 A pro Meter. Das Netzteil danach wählen und lange Streifen an beiden Enden einspeisen.
+- Die [M5Stack Unit CamS3-5MP](https://docs.m5stack.com/en/unit/Unit_CamS3-5MP) ist Kamera und LED-Controller in einem Gerät. Sie ist noch nicht auf Hardware getestet.
+- Die [Platine](https://github.com/ambiback/ambiback-hardware) ist optional und noch ein Prototyp.
+- Die Teile mit Links stehen im [Firmware-README](https://github.com/ambiback/ambiback-firmware/blob/main/README.de.md) und auf der [Teile-Seite](https://www.ambiback.de/selbstbau/teile/). Was getestet ist, steht in der Tabelle unter Repositories. Selbst gebaut? Zeig es in den [Discussions](https://github.com/ambiback/.github/discussions).
 
 ### Repositories
 
