@@ -69,7 +69,7 @@ The basic build needs no PCB and no soldering. There are two common setups:
 - **M5Stack Atom Lite** as LED controller, with strip, power supply and wiring: not yet tested with the current firmware ([test it](https://github.com/ambiback/ambiback-firmware/issues/33)). Relaying from the camera to an Atom Lite ([test it](https://github.com/ambiback/ambiback-firmware/issues/32)) and sending from AmbiBack PC to an Atom Lite ([test it](https://github.com/ambiback/ambiback-pc/issues/66)) have not been confirmed yet either.
 - **M5Stack Unit CamS3-5MP:** compiles, not yet tested on hardware ([test it](https://github.com/ambiback/ambiback-firmware/issues/34)).
 - **PCB:** not tested with the current firmware ([test it](https://github.com/ambiback/ambiback-hardware/issues/1)).
-- **Web Flasher:** flashing tested on real boards.
+- **Web Flasher:** flashing tested on real boards. Device status, Wi-Fi setup and the crash report only with a simulated device so far ([test it](https://github.com/ambiback/ambiback-web-flasher/issues/16)).
 
 If you build one, please report what works and what does not in the linked issue, or for any other board in [this issue](https://github.com/ambiback/ambiback-firmware/issues/30). Lights for AmbiBack PC: [overview of tester issues](https://github.com/ambiback/ambiback-pc/issues/58).
 
@@ -136,7 +136,7 @@ The v0r1 LED controller PCB for the M5Stack Atom Lite was designed by [Andreas "
 | --- | --- | --- |
 | [ambiback-firmware](https://github.com/ambiback/ambiback-firmware) | ESP32 firmware | All 14 device types compile with Arduino ESP32 core 3.3.7. Tested on real hardware: operating modes and colour test (0.5.238), Philips Hue and online update; on an M5Stack Timer Camera X the firmware list (0.5.239), automatic corner detection in a dark room (0.5.240) and relaying to a Bridge (0.5.243). Unit CamS3 not confirmed yet |
 | [ambiback-ui](https://github.com/ambiback/ambiback-ui) | React web interface | [Live on GitHub Pages](https://ambiback.github.io/ambiback-ui/), tested on real hardware |
-| [ambiback-web-flasher](https://github.com/ambiback/ambiback-web-flasher) | USB flasher in the browser | [Live](https://ambiback.github.io/ambiback-web-flasher/), flashing tested on real boards |
+| [ambiback-web-flasher](https://github.com/ambiback/ambiback-web-flasher) | USB flasher in the browser | [Live](https://ambiback.github.io/ambiback-web-flasher/), flashing tested on real boards, [testers wanted](https://github.com/ambiback/ambiback-web-flasher/issues/16) for Wi-Fi setup and crash report |
 | [ambiback-flasher](https://github.com/ambiback/ambiback-flasher) | Windows tool to build and flash | [Release](https://github.com/ambiback/ambiback-flasher/releases/latest) with installer, version 1.1.2 tested with real hardware |
 | [ambiback-manager](https://github.com/ambiback/ambiback-manager) | Android app | [Release](https://github.com/ambiback/ambiback-manager/releases/latest), tested on a phone with real AmbiBack hardware |
 | [ambiback-pc](https://github.com/ambiback/ambiback-pc) | Windows client | [Release](https://github.com/ambiback/ambiback-pc/releases/latest), Hue, WLED and a Govee H619A tested with real devices, [testers wanted](https://github.com/ambiback/ambiback-pc/issues/58) for the other lights |
@@ -195,7 +195,7 @@ Der Grundaufbau braucht keine Platine und keinen Lötkolben. Es gibt zwei üblic
 - **M5Stack Atom Lite** als LED-Controller, mit Streifen, Netzteil und Verkabelung: mit der aktuellen Firmware noch nicht getestet ([testen](https://github.com/ambiback/ambiback-firmware/issues/33)). Auch die Weiterleitung von der Kamera an einen Atom Lite ([testen](https://github.com/ambiback/ambiback-firmware/issues/32)) und das Senden von AmbiBack PC an einen Atom Lite ([testen](https://github.com/ambiback/ambiback-pc/issues/66)) sind noch nicht bestätigt.
 - **M5Stack Unit CamS3-5MP:** baut, noch nicht auf Hardware getestet ([testen](https://github.com/ambiback/ambiback-firmware/issues/34)).
 - **Platine:** nicht mit der aktuellen Firmware getestet ([testen](https://github.com/ambiback/ambiback-hardware/issues/1)).
-- **Web Flasher:** Flashen auf echten Boards getestet.
+- **Web Flasher:** Flashen auf echten Boards getestet. Gerätestatus, WLAN-Einrichtung und Absturzbericht bisher nur mit einem simulierten Gerät ([testen](https://github.com/ambiback/ambiback-web-flasher/issues/16)).
 
 Wer nachbaut: Bitte im verlinkten Issue berichten, was funktioniert und was nicht, für alle anderen Boards in [diesem Issue](https://github.com/ambiback/ambiback-firmware/issues/30). Lampen für AmbiBack PC: [Übersicht der Tester-Issues](https://github.com/ambiback/ambiback-pc/issues/58). Auf Deutsch ist auch gut.
 
@@ -213,7 +213,7 @@ Gut zu wissen:
 | --- | --- | --- |
 | [ambiback-firmware](https://github.com/ambiback/ambiback-firmware) | ESP32-Firmware für LEDs, Kamera, DreamScreen, Hue und Netzwerk-Clients | Alle 14 Gerätetypen bauen mit dem Arduino-ESP32-Core 3.3.7. Auf echter Hardware getestet: Betriebsarten und Farbtest (0.5.238), Philips Hue und Online-Update; auf einer M5Stack Timer Camera X die Firmware-Liste (0.5.239), die automatische Eckenerkennung im dunklen Raum (0.5.240) und die Weiterleitung an eine Bridge (0.5.243). Unit CamS3 noch nicht bestätigt |
 | [ambiback-ui](https://github.com/ambiback/ambiback-ui) | Weboberfläche für Handy und Desktop | [Auf GitHub Pages](https://ambiback.github.io/ambiback-ui/), auf echter Hardware getestet |
-| [ambiback-web-flasher](https://github.com/ambiback/ambiback-web-flasher) | USB-Flasher im Browser mit seriellem Monitor und Absturz-Decoder | [Online](https://ambiback.github.io/ambiback-web-flasher/), Flashen auf echten Boards getestet |
+| [ambiback-web-flasher](https://github.com/ambiback/ambiback-web-flasher) | USB-Flasher im Browser mit seriellem Monitor und Absturz-Decoder | [Online](https://ambiback.github.io/ambiback-web-flasher/), Flashen auf echten Boards getestet, [Tester gesucht](https://github.com/ambiback/ambiback-web-flasher/issues/16) für WLAN-Einrichtung und Absturzbericht |
 | [ambiback-flasher](https://github.com/ambiback/ambiback-flasher) | Windows-Tool zum Bauen und Flashen der Firmware | [Release](https://github.com/ambiback/ambiback-flasher/releases/latest) mit Installer, Version 1.1.2 mit echter Hardware getestet |
 | [ambiback-manager](https://github.com/ambiback/ambiback-manager) | Android-App zum Finden, Einrichten und Steuern | [Release](https://github.com/ambiback/ambiback-manager/releases/latest), auf einem Handy mit echter AmbiBack-Hardware getestet |
 | [ambiback-pc](https://github.com/ambiback/ambiback-pc) | Windows-Client für AmbiBack, Hue, WLED, Govee, OpenRGB, Nanoleaf und LIFX | [Release](https://github.com/ambiback/ambiback-pc/releases/latest), Hue, WLED und ein Govee H619A mit echten Geräten getestet, [Tester gesucht](https://github.com/ambiback/ambiback-pc/issues/58) für die übrigen Lampen |
