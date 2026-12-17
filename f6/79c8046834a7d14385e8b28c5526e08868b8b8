@@ -1,0 +1,29 @@
+CONTRIBUTING.md
+  s_6d224d7654da94::t_da8c2fb6a38c60 24,41
+profile/README.md
+  s_3241cc2023e849::t_db6dfaff033443 72,139,198,216
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f679c8046834a7d14385e8b28c5526e08868b8b8",
+  "prompts": {},
+  "sessions": {
+    "s_3241cc2023e849": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3657c93d-0b74-401d-86a9-8cceec1b6882",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Andre Lorbach <alorbach@adiscon.com>"
+    },
+    "s_6d224d7654da94": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e5585c96-2a89-4986-9e23-92dd56c24a52",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Andre Lorbach <alorbach@adiscon.com>"
+    }
+  }
+}
