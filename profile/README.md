@@ -63,13 +63,23 @@ The basic build needs no PCB and no soldering. There are two common setups:
 3. **Set it up:** in the [Web UI](https://ambiback.github.io/ambiback-ui/), set the LED count and where the strip starts. For the camera build, select the LED controller on the camera's page and press **Detect TV corners**.
 4. **Mount it:** the strip goes on the back of the TV, the camera in front of it facing the screen. Holders to print are on the [3D print page](https://www.ambiback.de/en/diy/3d-print/).
 
+**Test status (December 2026):**
+
+- **M5Stack Timer Camera X:** tested with the current firmware: firmware list, automatic corner detection in a dark room, and relaying the colors to an AmbiBack Bridge.
+- **M5Stack Atom Lite** as LED controller, with strip, power supply and wiring: not yet tested with the current firmware. Relaying from the camera to an Atom Lite and sending from AmbiBack PC to an Atom Lite have not been confirmed yet either.
+- **M5Stack Unit CamS3-5MP:** compiles, not yet tested on hardware.
+- **PCB:** not tested with the current firmware.
+- **Web Flasher:** flashing tested on real boards.
+
+If you build one, please report what works and what does not in [Discussions](https://github.com/ambiback/.github/discussions).
+
 Good to know:
 
 - The firmware drives WS2812B LEDs (GRB), up to 256 per output.
 - At full white a WS2812B LED draws up to about 60 mA, so a strip with 60 LEDs/m draws up to about 3.6 A per meter. Choose the supply for that, and feed power in at both ends of long strips.
-- The [M5Stack Unit CamS3-5MP](https://docs.m5stack.com/en/unit/Unit_CamS3-5MP) is camera and LED controller in one device. It has not been tested on hardware yet.
+- The [M5Stack Unit CamS3-5MP](https://docs.m5stack.com/en/unit/Unit_CamS3-5MP) is camera and LED controller in one device.
 - The [PCB](https://github.com/ambiback/ambiback-hardware) is optional and still a prototype.
-- The parts with links are in the [firmware README](https://github.com/ambiback/ambiback-firmware#parts) and on the [parts page](https://www.ambiback.de/en/diy/parts/). What has been tested is in the table under [All repositories](#all-repositories). Built one? Share it in [Discussions](https://github.com/ambiback/.github/discussions).
+- The parts with links are in the [firmware README](https://github.com/ambiback/ambiback-firmware#parts) and on the [parts page](https://www.ambiback.de/en/diy/parts/).
 
 ## Projects
 
@@ -179,13 +189,23 @@ Der Grundaufbau braucht keine Platine und keinen Lötkolben. Es gibt zwei üblic
 3. **Einrichten:** In der [Weboberfläche](https://ambiback.github.io/ambiback-ui/) LED-Anzahl und Anfang des Streifens einstellen. Bei der Kamera-Variante auf der Seite der Kamera den LED-Controller auswählen und **Detect TV corners** drücken.
 4. **Montieren:** Der Streifen kommt auf die Rückseite des Fernsehers, die Kamera davor mit Blick auf den Bildschirm. Halter zum Drucken gibt es auf der [Druckdaten-Seite](https://www.ambiback.de/selbstbau/druckdaten/).
 
+**Teststand (Dezember 2026):**
+
+- **M5Stack Timer Camera X:** mit der aktuellen Firmware getestet: Firmware-Liste, automatische Eckenerkennung im dunklen Raum und Weiterleitung der Farben an eine AmbiBack Bridge.
+- **M5Stack Atom Lite** als LED-Controller, mit Streifen, Netzteil und Verkabelung: mit der aktuellen Firmware noch nicht getestet. Auch die Weiterleitung von der Kamera an einen Atom Lite und das Senden von AmbiBack PC an einen Atom Lite sind noch nicht bestätigt.
+- **M5Stack Unit CamS3-5MP:** baut, noch nicht auf Hardware getestet.
+- **Platine:** nicht mit der aktuellen Firmware getestet.
+- **Web Flasher:** Flashen auf echten Boards getestet.
+
+Wer nachbaut: Bitte in den [Discussions](https://github.com/ambiback/.github/discussions) berichten, was funktioniert und was nicht.
+
 Gut zu wissen:
 
 - Die Firmware steuert WS2812B-LEDs (GRB), bis zu 256 pro Ausgang.
 - Bei vollem Weiß zieht eine WS2812B-LED bis zu etwa 60 mA, ein Streifen mit 60 LEDs/m also bis zu etwa 3,6 A pro Meter. Das Netzteil danach wählen und lange Streifen an beiden Enden einspeisen.
-- Die [M5Stack Unit CamS3-5MP](https://docs.m5stack.com/en/unit/Unit_CamS3-5MP) ist Kamera und LED-Controller in einem Gerät. Sie ist noch nicht auf Hardware getestet.
+- Die [M5Stack Unit CamS3-5MP](https://docs.m5stack.com/en/unit/Unit_CamS3-5MP) ist Kamera und LED-Controller in einem Gerät.
 - Die [Platine](https://github.com/ambiback/ambiback-hardware) ist optional und noch ein Prototyp.
-- Die Teile mit Links stehen im [Firmware-README](https://github.com/ambiback/ambiback-firmware/blob/main/README.de.md) und auf der [Teile-Seite](https://www.ambiback.de/selbstbau/teile/). Was getestet ist, steht in der Tabelle unter Repositories. Selbst gebaut? Zeig es in den [Discussions](https://github.com/ambiback/.github/discussions).
+- Die Teile mit Links stehen im [Firmware-README](https://github.com/ambiback/ambiback-firmware/blob/main/README.de.md) und auf der [Teile-Seite](https://www.ambiback.de/selbstbau/teile/).
 
 ### Repositories
 
