@@ -58,7 +58,7 @@ The basic build needs no PCB and no soldering. There are two common setups:
 | LEDs | WS2812B strip, 5 V | WS2812B strip, 5 V |
 | Power | 5 V supply sized for the strip | 5 V supply sized for the strip, plus USB power for the camera |
 
-1. **Wire it:** LED data (DIN) to the yellow wire of the Atom Lite's Grove port (GPIO 26). 5 V and GND from the power supply to the strip, and GND of the supply also to the Atom Lite.
+1. **Wire it:** 5 V and GND from the power supply to the strip. LED data (DIN) goes to the yellow wire of the Atom Lite's Grove cable (GPIO 26), GND to the black wire. The Atom Lite is powered either by USB or by the LED power supply through the Grove cable (red wire 5 V, black wire GND).
 2. **Flash it:** install the firmware on each board with the [Web Flasher](https://ambiback.github.io/ambiback-web-flasher/) and set up Wi-Fi there.
 3. **Set it up:** in the [Web UI](https://ambiback.github.io/ambiback-ui/), set the LED count and where the strip starts. For the camera build, select the LED controller on the camera's page and press **Detect TV corners**.
 4. **Mount it:** the strip goes on the back of the TV, the camera in front of it facing the screen. Holders to print are on the [3D print page](https://www.ambiback.de/en/diy/3d-print/).
@@ -174,7 +174,7 @@ Der Grundaufbau braucht keine Platine und keinen Lötkolben. Es gibt zwei üblic
 | LEDs | WS2812B-Streifen, 5 V | WS2812B-Streifen, 5 V |
 | Strom | 5-V-Netzteil passend zum Streifen | 5-V-Netzteil passend zum Streifen, dazu USB-Strom für die Kamera |
 
-1. **Verkabeln:** LED-Daten (DIN) an die gelbe Ader des Grove-Anschlusses am Atom Lite (GPIO 26). 5 V und GND vom Netzteil an den Streifen, GND des Netzteils auch an den Atom Lite.
+1. **Verkabeln:** 5 V und GND vom Netzteil an den Streifen. LED-Daten (DIN) an die gelbe Ader des Grove-Kabels am Atom Lite (GPIO 26), GND an die schwarze Ader. Der Atom Lite bekommt seinen Strom entweder per USB oder vom LED-Netzteil über das Grove-Kabel (rote Ader 5 V, schwarze Ader GND).
 2. **Flashen:** Die Firmware mit dem [Web Flasher](https://ambiback.github.io/ambiback-web-flasher/) auf jedes Board spielen und dort das WLAN einrichten.
 3. **Einrichten:** In der [Weboberfläche](https://ambiback.github.io/ambiback-ui/) LED-Anzahl und Anfang des Streifens einstellen. Bei der Kamera-Variante auf der Seite der Kamera den LED-Controller auswählen und **Detect TV corners** drücken.
 4. **Montieren:** Der Streifen kommt auf die Rückseite des Fernsehers, die Kamera davor mit Blick auf den Bildschirm. Halter zum Drucken gibt es auf der [Druckdaten-Seite](https://www.ambiback.de/selbstbau/druckdaten/).
