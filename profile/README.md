@@ -139,7 +139,7 @@ The v0r1 LED controller PCB for the M5Stack Atom Lite was designed by [Andreas "
 | [ambiback-web-flasher](https://github.com/ambiback/ambiback-web-flasher) | USB flasher in the browser | [Live](https://ambiback.github.io/ambiback-web-flasher/), flashing tested on real boards |
 | [ambiback-flasher](https://github.com/ambiback/ambiback-flasher) | Windows tool to build and flash | [Release](https://github.com/ambiback/ambiback-flasher/releases/latest) with installer, version 1.1.2 tested with real hardware |
 | [ambiback-manager](https://github.com/ambiback/ambiback-manager) | Android app | [Release](https://github.com/ambiback/ambiback-manager/releases/latest), tested on a phone with real AmbiBack hardware |
-| [ambiback-pc](https://github.com/ambiback/ambiback-pc) | Windows client | [Release](https://github.com/ambiback/ambiback-pc/releases/latest), Hue and WLED tested with real devices, [testers wanted](https://github.com/ambiback/ambiback-pc/issues/58) for the other lights |
+| [ambiback-pc](https://github.com/ambiback/ambiback-pc) | Windows client | [Release](https://github.com/ambiback/ambiback-pc/releases/latest), Hue, WLED and a Govee H619A tested with real devices, [testers wanted](https://github.com/ambiback/ambiback-pc/issues/58) for the other lights |
 | [ambiback-hardware](https://github.com/ambiback/ambiback-hardware) | LED controller PCB | Prototype, not tested with the current firmware |
 | [ambiback-tv-legacy](https://github.com/ambiback/ambiback-tv-legacy) | Former Android TV app | Archived, not rebuilt |
 
@@ -216,7 +216,7 @@ Gut zu wissen:
 | [ambiback-web-flasher](https://github.com/ambiback/ambiback-web-flasher) | USB-Flasher im Browser mit seriellem Monitor und Absturz-Decoder | [Online](https://ambiback.github.io/ambiback-web-flasher/), Flashen auf echten Boards getestet |
 | [ambiback-flasher](https://github.com/ambiback/ambiback-flasher) | Windows-Tool zum Bauen und Flashen der Firmware | [Release](https://github.com/ambiback/ambiback-flasher/releases/latest) mit Installer, Version 1.1.2 mit echter Hardware getestet |
 | [ambiback-manager](https://github.com/ambiback/ambiback-manager) | Android-App zum Finden, Einrichten und Steuern | [Release](https://github.com/ambiback/ambiback-manager/releases/latest), auf einem Handy mit echter AmbiBack-Hardware getestet |
-| [ambiback-pc](https://github.com/ambiback/ambiback-pc) | Windows-Client für AmbiBack, Hue, WLED, Govee, OpenRGB, Nanoleaf und LIFX | [Release](https://github.com/ambiback/ambiback-pc/releases/latest), Hue und WLED mit echten Geräten getestet, [Tester gesucht](https://github.com/ambiback/ambiback-pc/issues/58) für die übrigen Lampen |
+| [ambiback-pc](https://github.com/ambiback/ambiback-pc) | Windows-Client für AmbiBack, Hue, WLED, Govee, OpenRGB, Nanoleaf und LIFX | [Release](https://github.com/ambiback/ambiback-pc/releases/latest), Hue, WLED und ein Govee H619A mit echten Geräten getestet, [Tester gesucht](https://github.com/ambiback/ambiback-pc/issues/58) für die übrigen Lampen |
 | [ambiback-hardware](https://github.com/ambiback/ambiback-hardware) | Platine für den LED-Controller | Prototyp, nicht mit der aktuellen Firmware getestet |
 | [ambiback-tv-legacy](https://github.com/ambiback/ambiback-tv-legacy) | Frühere Android-TV-App | Archiviert, nicht neu gebaut |
 
