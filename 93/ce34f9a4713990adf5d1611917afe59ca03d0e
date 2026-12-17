@@ -1,0 +1,19 @@
+profile/README.md
+  s_6d224d7654da94::t_936fc4853b50ab 66-75,80,82,192-201,206,208
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "93ce34f9a4713990adf5d1611917afe59ca03d0e",
+  "prompts": {},
+  "sessions": {
+    "s_6d224d7654da94": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e5585c96-2a89-4986-9e23-92dd56c24a52",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Andre Lorbach <alorbach@adiscon.com>"
+    }
+  }
+}
