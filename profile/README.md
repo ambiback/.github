@@ -21,7 +21,7 @@
 **AmbiBack** lets the light behind your TV or monitor follow the picture. An ESP32 drives the LED strip and gets its colors from a camera that films the screen, from a PC that captures the desktop, or over the network. It can also pass the colors on to Philips Hue and other lights.
 
 > [!NOTE]
-> AmbiBack devices have not been on sale for around five years. This is a DIY and open-source project, with no product support. The code moved to this organization in November 2026. Each repository says what has been tested on real hardware since then.
+> AmbiBack devices have not been on sale for around five years. This is a DIY and open-source project. The code moved to this organization in November 2026. Each repository says what has been tested on real hardware since then. Report problems and bugs as an issue in the matching repository; they get fixed there.
 
 ## How it works
 
@@ -115,7 +115,7 @@ Finds AmbiBack devices in the network, sets them up over Wi-Fi or USB and contro
 
 ### Windows client · [ambiback-pc](https://github.com/ambiback/ambiback-pc)
 
-Captures the Windows desktop and sends the colors to AmbiBack devices, Philips Hue (Entertainment), WLED, Govee, OpenRGB, Nanoleaf and LIFX. Setup and portable ZIP in the [releases](https://github.com/ambiback/ambiback-pc/releases/latest).
+Captures the Windows desktop and sends the colors to AmbiBack devices, Philips Hue (Entertainment), WLED, Govee, OpenRGB, Nanoleaf and LIFX. It also controls a phone running AmbiBack Cam. Setup and portable ZIP in the [releases](https://github.com/ambiback/ambiback-pc/releases/latest).
 
 <p align="center">
   <img src="images/pc.png" alt="AmbiBack PC: two monitors, a device list with AmbiBack and Hue lights" width="49%">
@@ -162,7 +162,7 @@ Philips Hue, DreamScreen, WLED, Govee, OpenRGB, Nanoleaf, LIFX and M5Stack are t
 **AmbiBack** lässt das Licht hinter Fernseher oder Monitor dem Bild folgen. Ein ESP32 steuert den LED-Streifen und bekommt die Farben von einer Kamera, die den Bildschirm filmt, von einem PC, der den Desktop erfasst, oder über das Netzwerk. Die Farben kann es auch an Philips Hue und andere Lampen weitergeben.
 
 > [!NOTE]
-> AmbiBack-Geräte werden seit rund fünf Jahren nicht mehr verkauft. AmbiBack ist heute ein DIY- und Open-Source-Projekt ohne Produktsupport. Der Code ist im November 2026 in diese Organisation umgezogen. Jedes Repository sagt, was seitdem mit echter Hardware getestet wurde.
+> AmbiBack-Geräte werden seit rund fünf Jahren nicht mehr verkauft. AmbiBack ist heute ein DIY- und Open-Source-Projekt. Der Code ist im November 2026 in diese Organisation umgezogen. Jedes Repository sagt, was seitdem mit echter Hardware getestet wurde. Probleme und Fehler meldest du als Issue im passenden Repository, dort werden sie behoben.
 
 ### So funktioniert es
 
