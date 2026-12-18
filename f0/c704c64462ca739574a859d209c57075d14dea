@@ -1,0 +1,19 @@
+profile/README.md
+  s_b82f11d228f94a::t_eae09ecd58ed5f 24,118,165
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f0c704c64462ca739574a859d209c57075d14dea",
+  "prompts": {},
+  "sessions": {
+    "s_b82f11d228f94a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a283e3-7525-7fe2-919a-f0d279d0d512",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Andre Lorbach <1675286+alorbach@users.noreply.github.com>"
+    }
+  }
+}
